@@ -1,7 +1,5 @@
-import React from 'react'
 import Navbar from './components/Navbar'
 import HeroSection from './components/HeroSection'
-import CompetitionCard from './components/CompetitionCard'
 import Competition from './components/Competition'
 import UserJourney from './components/UserJourney'
 import WhatIsBotLeague from './components/WhatIsBotLeague'
@@ -16,9 +14,7 @@ import JoinEcosystem from './components/JoinEcosystem'
 
 const App = () => {
 
-  const title = "this is title"
-  const date = "this is date"
-  const location = "this is location"
+
   return (
     <div>
      <Navbar/>
